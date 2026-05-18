@@ -21,6 +21,8 @@ DerivedData
 *.ipa
 *.xcuserstate
 **/.xcode.env.local
+# Local `xcodebuild -showBuildSettings` dumps (may contain machine-specific paths)
+buildsettings.txt
 
 # Android/IntelliJ
 #

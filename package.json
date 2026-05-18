@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
+    "sync-fonts:android": "mkdir -p android/app/src/main/assets/fonts && cp ios/SampleFont/*.ttf android/app/src/main/assets/fonts/",
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "lint": "eslint .",
@@ -10,9 +11,11 @@
     "test": "jest"
   },
   "dependencies": {
+      "@boltearth/react-native-sdk": "github:BOLT-EARTH/bolt-earth-react-native-sdk#1.0.0",
+    "@react-native-async-storage/async-storage": "^3.0.2",
+    "@react-native/new-app-screen": "0.85.1",
     "react": "19.2.3",
     "react-native": "0.85.1",
-    "@react-native/new-app-screen": "0.85.1",
     "react-native-safe-area-context": "^5.5.2"
   },
   "devDependencies": {

@@ -5,17 +5,40 @@ require Pod::Executable.execute_command('node', ['-p',
     {paths: [process.argv[1]]},
   )', __dir__]).strip
 
-platform :ios, min_ios_version_supported
+# True when this Pods native target compiles Swift sources (not binary-only pods).
+def pods_target_compiles_swift?(target)
+  return false unless target.respond_to?(:source_build_phase)
+  phase = target.source_build_phase
+  return false unless phase
+  phase.files.any? do |build_file|
+    ref = build_file.file_ref
+    next false unless ref
+    p = ref.path&.to_s || ''
+    p.end_with?('.swift') || ref.last_known_file_type == 'sourcecode.swift'
+  end
+end
+
+platform :ios, '15.1'
 prepare_react_native_project!
 
-linkage = ENV['USE_FRAMEWORKS']
-if linkage != nil
-  Pod::UI.puts "Configuring Pod with #{linkage}ally linked Frameworks".green
-  use_frameworks! :linkage => linkage.to_sym
-end
+# Dynamic frameworks + React-Core-prebuilt often break ReactCodegen linking (undefined
+# facebook::react::Sealable / DebugStringConvertible / ShadowNode debug symbols).
+# Building RN core from source fixes those link steps. Export `RCT_USE_PREBUILT_RNCORE=1`
+# before `pod install` if you want Maven prebuilts (may break codegen link with dynamic frameworks).
+ENV['RCT_USE_PREBUILT_RNCORE'] = '0' unless ENV['RCT_USE_PREBUILT_RNCORE']
+
+use_frameworks! :linkage => :dynamic
+
+# Pods where BUILD_LIBRARY_FOR_DISTRIBUTION must stay off (Swift module/class name
+# collision when library evolution is enabled — see Apple swift#56573; AsyncStorage hits this).
+PODS_SKIP_BUILD_LIBRARY_FOR_DISTRIBUTION = %w[AsyncStorage].freeze
 
 target 'BoltEarthRNTest' do
   config = use_native_modules!
+
+    # BoltEarth iOS SDK
+    pod 'BoltEarthUiSdkCore',
+      :podspec => 'https://raw.githubusercontent.com/BOLT-EARTH/bolt-earth-ios-sdk/main/BoltEarthUiSdkCore.podspec'
 
   use_react_native!(
     :path => config[:reactNativePath],
@@ -30,5 +53,38 @@ target 'BoltEarthRNTest' do
       :mac_catalyst_enabled => false,
       # :ccache_enabled => true
     )
+    # Keep all pod targets compatible with RN and SDK dependencies.
+    installer.pods_project.targets.each do |target|
+      target.build_configurations.each do |config|
+        if config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'].to_f < 15.1
+          config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.1'
+        end
+
+        # Vendored BoltEarthUiSdkCore links Swift pods at @rpath; align ABI for Swift pods
+        # that tolerate library evolution. Skip known-broken targets (e.g. AsyncStorage).
+        if pods_target_compiles_swift?(target) &&
+            !PODS_SKIP_BUILD_LIBRARY_FOR_DISTRIBUTION.include?(target.name)
+          config.build_settings['SWIFT_VERSION'] = '5.0'
+          config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
+        end
+      end
+    end
+
+    # Also enforce deployment target on user project targets to avoid hidden
+    # per-config/per-target overrides that can still compile with iOS 13.
+    installer.aggregate_targets.each do |aggregate_target|
+      aggregate_target.user_project.native_targets.each do |native_target|
+        native_target.build_configurations.each do |build_config|
+          build_config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.1'
+        end
+      end
+      aggregate_target.user_project.save
+    end
+
+    # HyperSDK required post_install step.
+    fuse_path = File.join(installer.sandbox.root.to_s, "HyperSDK", "fuse.rb")
+    if File.exist?(fuse_path)
+      `ruby #{fuse_path}`
+    end
   end
 end
