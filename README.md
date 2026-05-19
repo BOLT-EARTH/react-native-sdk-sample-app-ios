@@ -105,7 +105,6 @@ npm run android
 
 | Field | What to enter |
 |-------|--------------|
-| **Client ID** | Your registered BoltEarth client identifier |
 | **SDK token** | Your registered BoltEarth SDK token |
 
 1. Tap **Initialize** — authenticates with the BoltEarth backend.
