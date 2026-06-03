@@ -1,6 +1,6 @@
 # BoltEarth React Native SDK — Sample App
 
-A minimal React Native app that demonstrates how to integrate and use the [BoltEarth iOS SDK](https://github.com/BOLT-EARTH/bolt-earth-ios-sdk) via the [BoltEarth React Native SDK](https://github.com/BOLT-EARTH/bolt-earth-react-native-sdk).
+A minimal React Native app that demonstrates how to integrate and use the [BoltEarth iOS SDK](https://github.com/debashish310/BoltEarthUiSdkCore) via the [BoltEarth React Native SDK](https://github.com/debashish310/bolt-earth-react-native-sdk).
 
 > **Platform note:** The BoltEarth native bridge targets **iOS only**. Running on Android shows a placeholder screen.
 
@@ -33,6 +33,23 @@ cd react-native-sdk-sample-app-ios
 ```bash
 npm ci
 ```
+
+The React Native bridge is pulled from GitHub (not npm registry):
+
+```bash
+npm install github:debashish310/bolt-earth-react-native-sdk#1.0.0
+```
+
+(`package.json` already declares this dependency; run the command above if you need to refresh `package-lock.json` after changing the tag or repo.)
+
+### SDK versions
+
+| Component | Version | Where it is set |
+|-----------|---------|-----------------|
+| React Native wrapper (`@boltearth/react-native-sdk`) | **1.0.0** | `package.json` → `github:debashish310/bolt-earth-react-native-sdk#1.0.0` |
+| Native iOS SDK (`BoltEarthUiSdkCore`) | **1.0.1** | `ios/Podfile` → podspec on [`main`](https://github.com/debashish310/BoltEarthUiSdkCore) (`s.version = '1.0.1'` in that file) |
+
+The npm tag and native pod version are independent: wrapper **1.0.0**, native **1.0.1** from the remote podspec. Do not add `'1.0.1'` next to `:podspec` — CocoaPods errors with *"A dependency with an external source may not specify version requirements"*.
 
 ---
 
@@ -122,7 +139,7 @@ Theme colour, language, and font options are configurable directly on the screen
 BoltEarthDemoScreen.tsx   # Main demo screen (credentials, init, flows)
 App.tsx                   # Root component
 ios/
-  Podfile                 # CocoaPods config (BoltEarthUiSdkCore + RN pods)
+  Podfile                 # BoltEarthUiSdkCore podspec (debashish310/BoltEarthUiSdkCore) + RN pods
   SampleFont/             # Roboto TTF files for iOS UIAppFonts
 android/
   app/src/main/assets/fonts/  # Roboto TTF files for Android (sync-fonts:android)
