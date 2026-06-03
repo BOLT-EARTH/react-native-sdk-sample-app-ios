@@ -1,6 +1,6 @@
 PODS:
   - Airborne (0.14.0)
-  - AsyncStorage (3.0.2):
+  - AsyncStorage (3.1.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -24,13 +24,13 @@ PODS:
   - BoltEarthReactNativeSdk (1.0.0):
     - BoltEarthUiSdkCore
     - React-Core
-  - BoltEarthUiSdkCore (1.0.0):
+  - BoltEarthUiSdkCore (1.0.1):
     - CocoaMQTT/WebSockets (= 2.1.6)
     - CryptoSwift (= 1.7.1)
     - DropDown (= 2.3.13)
     - FittedSheets (= 2.7.1)
     - HyperSDK (= 2.2.5)
-    - IQKeyboardManagerSwift (= 6.5.11)
+    - IQKeyboardManagerSwift (~> 8.0)
     - lottie-ios
     - PhoneNumberKit (= 3.7.3)
     - Rudder (= 1.31.1)
@@ -54,7 +54,46 @@ PODS:
     - Airborne (= 0.14.0)
     - HyperCore (= 0.1.8)
     - JuspaySafeBrowser (= 0.1.93)
-  - IQKeyboardManagerSwift (6.5.11)
+  - IQKeyboardCore (1.0.9)
+  - IQKeyboardManagerSwift (8.0.3):
+    - IQKeyboardManagerSwift/Appearance (= 8.0.3)
+    - IQKeyboardManagerSwift/Core (= 8.0.3)
+    - IQKeyboardManagerSwift/IQKeyboardReturnManager (= 8.0.3)
+    - IQKeyboardManagerSwift/IQKeyboardToolbarManager (= 8.0.3)
+    - IQKeyboardManagerSwift/IQTextView (= 8.0.3)
+    - IQKeyboardManagerSwift/Resign (= 8.0.3)
+  - IQKeyboardManagerSwift/Appearance (8.0.3):
+    - IQKeyboardManagerSwift/Core
+    - IQTextInputViewNotification
+  - IQKeyboardManagerSwift/Core (8.0.3):
+    - IQKeyboardNotification
+    - IQTextInputViewNotification
+  - IQKeyboardManagerSwift/IQKeyboardReturnManager (8.0.3):
+    - IQKeyboardReturnManager
+  - IQKeyboardManagerSwift/IQKeyboardToolbarManager (8.0.3):
+    - IQKeyboardManagerSwift/Core
+    - IQKeyboardToolbarManager
+  - IQKeyboardManagerSwift/IQTextView (8.0.3):
+    - IQTextView
+  - IQKeyboardManagerSwift/Resign (8.0.3):
+    - IQKeyboardManagerSwift/Core
+    - IQTextInputViewNotification
+  - IQKeyboardNotification (1.0.7)
+  - IQKeyboardReturnManager (1.0.6):
+    - IQKeyboardCore
+  - IQKeyboardToolbar (1.1.4):
+    - IQKeyboardToolbar/Core (= 1.1.4)
+  - IQKeyboardToolbar/Core (1.1.4):
+    - IQKeyboardCore
+    - IQKeyboardToolbar/Placeholderable
+  - IQKeyboardToolbar/Placeholderable (1.1.4)
+  - IQKeyboardToolbarManager (1.1.5):
+    - IQKeyboardToolbar
+    - IQTextInputViewNotification
+  - IQTextInputViewNotification (1.0.9):
+    - IQKeyboardCore
+  - IQTextView (1.0.5):
+    - IQKeyboardToolbar/Placeholderable
   - JuspaySafeBrowser (0.1.93)
   - lottie-ios (4.6.0)
   - MetricsReporter (2.0.0):
@@ -1347,7 +1386,7 @@ PODS:
     - React-RCTFBReactNativeSpec
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - react-native-safe-area-context (5.7.0):
+  - react-native-safe-area-context (5.8.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -1358,8 +1397,8 @@ PODS:
     - React-graphics
     - React-ImageManager
     - React-jsi
-    - react-native-safe-area-context/common (= 5.7.0)
-    - react-native-safe-area-context/fabric (= 5.7.0)
+    - react-native-safe-area-context/common (= 5.8.0)
+    - react-native-safe-area-context/fabric (= 5.8.0)
     - React-NativeModulesApple
     - React-RCTFabric
     - React-renderercss
@@ -1370,7 +1409,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - react-native-safe-area-context/common (5.7.0):
+  - react-native-safe-area-context/common (5.8.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -1391,7 +1430,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - react-native-safe-area-context/fabric (5.7.0):
+  - react-native-safe-area-context/fabric (5.8.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -1784,7 +1823,7 @@ PODS:
 DEPENDENCIES:
   - "AsyncStorage (from `../node_modules/@react-native-async-storage/async-storage`)"
   - "BoltEarthReactNativeSdk (from `../node_modules/@boltearth/react-native-sdk`)"
-  - BoltEarthUiSdkCore (from `https://raw.githubusercontent.com/BOLT-EARTH/bolt-earth-ios-sdk/main/BoltEarthUiSdkCore.podspec`)
+  - BoltEarthUiSdkCore (from `https://raw.githubusercontent.com/debashish310/BoltEarthUiSdkCore/main/BoltEarthUiSdkCore.podspec`)
   - FBLazyVector (from `../node_modules/react-native/Libraries/FBLazyVector`)
   - hermes-engine (from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`)
   - RCTDeprecation (from `../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation`)
@@ -1869,7 +1908,14 @@ SPEC REPOS:
     - FittedSheets
     - HyperCore
     - HyperSDK
+    - IQKeyboardCore
     - IQKeyboardManagerSwift
+    - IQKeyboardNotification
+    - IQKeyboardReturnManager
+    - IQKeyboardToolbar
+    - IQKeyboardToolbarManager
+    - IQTextInputViewNotification
+    - IQTextView
     - JuspaySafeBrowser
     - lottie-ios
     - MetricsReporter
@@ -1889,7 +1935,7 @@ EXTERNAL SOURCES:
   BoltEarthReactNativeSdk:
     :path: "../node_modules/@boltearth/react-native-sdk"
   BoltEarthUiSdkCore:
-    :podspec: https://raw.githubusercontent.com/BOLT-EARTH/bolt-earth-ios-sdk/main/BoltEarthUiSdkCore.podspec
+    :podspec: https://raw.githubusercontent.com/debashish310/BoltEarthUiSdkCore/main/BoltEarthUiSdkCore.podspec
   FBLazyVector:
     :path: "../node_modules/react-native/Libraries/FBLazyVector"
   hermes-engine:
@@ -2040,23 +2086,30 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   Airborne: 0abab8e0cac5b281c632866742e34c2777136a0d
-  AsyncStorage: 4804efd8f9b60da59dca7decfe26af205fb10438
-  BoltEarthReactNativeSdk: 7e8493b7654a970df2b676b11a9374ec7854e207
-  BoltEarthUiSdkCore: 1397351643ee9a58b6c8767b44da50a320f66e6d
+  AsyncStorage: 2a64353f54227b53077f0736e430f8ca45eec946
+  BoltEarthReactNativeSdk: 0b4a224f3af2a8508e1e36ad324a243ac3520f42
+  BoltEarthUiSdkCore: 67bf4d02f8ae29f067320da79c4b6dc16c919a59
   CocoaMQTT: 1f206228b29318eabdacad0c2e4e88575922c27a
   CryptoSwift: d3d18dc357932f7e6d580689e065cf1f176007c1
   DropDown: 8a2116376c1981888557f72ec2ffc9a5e0e456ec
   FBLazyVector: 5846a8972a2b330add2ff9c49d96dc98d6065d12
   FittedSheets: 38ec85129bf5c970f99d4dba4fbf48185c5fa98a
-  hermes-engine: 2aa7e3c453fd22f5f58d083a5bf2929c213c7549
+  hermes-engine: 77700460115841231ba620feef15f8242d8d8fe4
   HyperCore: ca4622aac87bff8f1a7b90f7ded3b0edf9acb483
   HyperSDK: 4c176c58a04933a514ecd9fcac3c82a17ace9fe7
-  IQKeyboardManagerSwift: c7955c0bdbf7b2eb29bb7daaa44e3d90f55a9a85
+  IQKeyboardCore: 250a88dfc713b2ecbe1dce250811d054fc016959
+  IQKeyboardManagerSwift: 7f6a9a1e2285732d3ff5f485ff921215253ea77e
+  IQKeyboardNotification: 3b9bc812a5af2cf97df08a363d9daa9fc0dc1848
+  IQKeyboardReturnManager: fcbf51fc68d7536fc1fbcca5231c4e82576b12ac
+  IQKeyboardToolbar: 8e3c1360d11f9edb16a64494761674eccb053fe9
+  IQKeyboardToolbarManager: d449479b5843d4a3fb902d03bf62d6ca031ac20e
+  IQTextInputViewNotification: 3b9fb27a16e7ee8958cc9092cfb07a1a9e1fd559
+  IQTextView: ae13b4922f22e6f027f62c557d9f4f236b19d5c7
   JuspaySafeBrowser: cc2fe2d41f52c4bb850a1ca0fec56933836b69cf
   lottie-ios: 8f959969761e9c45d70353667d00af0e5b9cadb3
   MetricsReporter: 364b98791e868b10e9d512eb50af28d8c11e5cdb
   MqttCocoaAsyncSocket: 77d3b74f76228dd5a05d1f9526eab101d415b30c
-  PhoneNumberKit: 3684748d15a7a3e140f717c72844fb0bfe1a9714
+  PhoneNumberKit: 24167b2b413e00f8132338eef0c14c0c0fc80665
   RCTDeprecation: 6b79e3924a314d4b9862ed02fba248bce4983c7f
   RCTRequired: 8a37bb367a0d2bb19bb6b3f78aa06fbf2961db51
   RCTSwiftUI: ee5c3d36d4e5fa11d80521a34716113b8f136fe0
@@ -2092,7 +2145,7 @@ SPEC CHECKSUMS:
   React-logger: fd57257b745c024f52f715ff30cffad190857a78
   React-Mapbuffer: ffbce5e6d52db3cd11ff9f5aeb06343ff0a62e5a
   React-microtasksnativemodule: aaaec1a7354fae19c05c4c0002bce55c361fc1b3
-  react-native-safe-area-context: 45435943d06e262f946fcc3f4c4de6bfd0c9cbe1
+  react-native-safe-area-context: f7d04fb7a42e10aab12b453f66ec5d9f73fbb08d
   React-NativeModulesApple: 1207a9472dc8616e103c8d88debb1f555cefe722
   React-networking: e7a504ee27b885cd15874d2c83c7495f882b94d7
   React-oscompat: 2d169b19b10331de940d3cc897cd1c82bea94712
@@ -2126,7 +2179,7 @@ SPEC CHECKSUMS:
   ReactAppDependencyProvider: 52da2413bc956c40a4de19ad32a92b87248f7ce8
   ReactCodegen: fe4196e9b39f9c72d67e258a7ae98b738a5de5c1
   ReactCommon: bcb36e5f097cd3990eb84bc5790551b6fe617d19
-  ReactNativeDependencies: 85c57592378d1665064c941be96e92ae0e8b2154
+  ReactNativeDependencies: 957f1b21b6692b9a11e7fb7d4e316c86e6293e5f
   RSCrashReporter: 6b8376ac729b0289ebe0908553e5f56d8171f313
   Rudder: 352cb3417238fb84cc083826d9a5a7cc91efaa69
   RudderKit: f272f9872183946452ac94cd7bb2244a71e6ca8f
@@ -2136,6 +2189,6 @@ SPEC CHECKSUMS:
   SwiftyJSON: f5b1bf1cd8dd53cd25887ac0eabcfd92301c6a5a
   Yoga: 41392d69c9cf6874d370cae9eeca71af6c2ee28a
 
-PODFILE CHECKSUM: b5ba16db91871f8bd2fe5397aa7308591fe46e83
+PODFILE CHECKSUM: e278d5e4bbdcd51277dbee2cf871dc991cd94630
 
 COCOAPODS: 1.15.2

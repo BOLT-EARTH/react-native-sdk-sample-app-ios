@@ -34,7 +34,7 @@ const DEMO_ROBOTO = {
 } as const;
 
 // Paste your registered sdk token here
-const DEMO_DEFAULT_SDK_TOKEN = 'paste_your_registered_sdk_token_here';
+const DEMO_DEFAULT_SDK_TOKEN = 'paste_your_registered_sdk_token_here_staging';
 
 const DEMO_LOCALIZATION = [
   {code: 'en', displayName: 'English'},
@@ -165,11 +165,12 @@ export default function BoltEarthDemoScreen() {
     }
     const cid = clientID.trim();
     const token = sdkToken.trim();
-
+    // staging: 'staging'
+    // production: 'production'
     await BoltEarthSDK.initializeWithOptions({
       clientID: cid,
       sdkToken: token,
-      environment: 'production',
+      environment: 'staging',
       language: selectedLocale.code,
       sdkRegularFontName: DEMO_ROBOTO.regular,
       sdkBoldFontName: DEMO_ROBOTO.bold,

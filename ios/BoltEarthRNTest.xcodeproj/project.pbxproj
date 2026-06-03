@@ -11,7 +11,7 @@
 		2D3C2197E1EBCC02FB977964 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
-		981270CF19FC2F1AC069E487 /* Pods_BoltEarthRNTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C50DEF06C53AF7606F3CDEA4 /* Pods_BoltEarthRNTest.framework */; };
+		952053F8D2827FEF4DB1F28A /* Pods_BoltEarthRNTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2751501AF92DC9B8A103ECD0 /* Pods_BoltEarthRNTest.framework */; };
 		A1B2C3D42F94000100A8FB7F /* MerchantConfig.txt in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D32F94000100A8FB7F /* MerchantConfig.txt */; };
 /* End PBXBuildFile section */
 
@@ -20,13 +20,13 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = BoltEarthRNTest/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = BoltEarthRNTest/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = BoltEarthRNTest/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		37443A4E8E1209435FC09B5A /* Pods-BoltEarthRNTest.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BoltEarthRNTest.debug.xcconfig"; path = "Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest.debug.xcconfig"; sourceTree = "<group>"; };
+		2751501AF92DC9B8A103ECD0 /* Pods_BoltEarthRNTest.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BoltEarthRNTest.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3DA87F2D2F93554000A8FB7F /* BoltEarthRNTest-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "BoltEarthRNTest-Bridging-Header.h"; sourceTree = "<group>"; };
-		4EE1B363262BDF32E42044FF /* Pods-BoltEarthRNTest.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BoltEarthRNTest.release.xcconfig"; path = "Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest.release.xcconfig"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = BoltEarthRNTest/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = BoltEarthRNTest/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		A1B2C3D32F94000100A8FB7F /* MerchantConfig.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = MerchantConfig.txt; sourceTree = "<group>"; };
-		C50DEF06C53AF7606F3CDEA4 /* Pods_BoltEarthRNTest.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BoltEarthRNTest.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AEAE7D29C0C9EA8296188155 /* Pods-BoltEarthRNTest.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BoltEarthRNTest.release.xcconfig"; path = "Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest.release.xcconfig"; sourceTree = "<group>"; };
+		E12D38D23B407CCCEE14AD52 /* Pods-BoltEarthRNTest.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BoltEarthRNTest.debug.xcconfig"; path = "Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest.debug.xcconfig"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -39,7 +39,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				981270CF19FC2F1AC069E487 /* Pods_BoltEarthRNTest.framework in Frameworks */,
+				952053F8D2827FEF4DB1F28A /* Pods_BoltEarthRNTest.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,7 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				C50DEF06C53AF7606F3CDEA4 /* Pods_BoltEarthRNTest.framework */,
+				2751501AF92DC9B8A103ECD0 /* Pods_BoltEarthRNTest.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -102,8 +102,8 @@
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				37443A4E8E1209435FC09B5A /* Pods-BoltEarthRNTest.debug.xcconfig */,
-				4EE1B363262BDF32E42044FF /* Pods-BoltEarthRNTest.release.xcconfig */,
+				E12D38D23B407CCCEE14AD52 /* Pods-BoltEarthRNTest.debug.xcconfig */,
+				AEAE7D29C0C9EA8296188155 /* Pods-BoltEarthRNTest.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -115,13 +115,13 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "BoltEarthRNTest" */;
 			buildPhases = (
-				5272053E20D249141FBB70BD /* [CP] Check Pods Manifest.lock */,
+				86BB650419E07F76E3138455 /* [CP] Check Pods Manifest.lock */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
-				3242C5DBCFA06E0F8EAE6069 /* [CP] Embed Pods Frameworks */,
-				32309456A5C6F8D3B922939A /* [CP] Copy Pods Resources */,
+				9F52467D152A6A59048342B1 /* [CP] Embed Pods Frameworks */,
+				7AF3C7CD103F9A5F62CF86F7 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -197,7 +197,7 @@
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"\\\"$WITH_ENVIRONMENT\\\" \\\"$REACT_NATIVE_XCODE\\\"\"\n";
 		};
-		32309456A5C6F8D3B922939A /* [CP] Copy Pods Resources */ = {
+		7AF3C7CD103F9A5F62CF86F7 /* [CP] Copy Pods Resources */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -205,33 +205,20 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		3242C5DBCFA06E0F8EAE6069 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		5272053E20D249141FBB70BD /* [CP] Check Pods Manifest.lock */ = {
+		86BB650419E07F76E3138455 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +240,27 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
+		9F52467D152A6A59048342B1 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BoltEarthRNTest/Pods-BoltEarthRNTest-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -269,7 +277,7 @@
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 37443A4E8E1209435FC09B5A /* Pods-BoltEarthRNTest.debug.xcconfig */;
+			baseConfigurationReference = E12D38D23B407CCCEE14AD52 /* Pods-BoltEarthRNTest.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -289,7 +297,7 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
-				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.sample.bundleid;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.package.sample;
 				PRODUCT_NAME = BoltEarthRNTest;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_OBJC_BRIDGING_HEADER = "BoltEarthRNTest-Bridging-Header.h";
@@ -302,7 +310,7 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4EE1B363262BDF32E42044FF /* Pods-BoltEarthRNTest.release.xcconfig */;
+			baseConfigurationReference = AEAE7D29C0C9EA8296188155 /* Pods-BoltEarthRNTest.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -321,7 +329,7 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
-				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.sample.bundleid;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.package.sample;
 				PRODUCT_NAME = BoltEarthRNTest;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_OBJC_BRIDGING_HEADER = "BoltEarthRNTest-Bridging-Header.h";
